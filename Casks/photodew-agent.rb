@@ -1,13 +1,13 @@
 cask "photodew-agent" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.4.7"
-  sha256 arm:   "96bcbd62989f09f18e02ab36b49f3769d8f28aea7200835fff3e2bd581830a8f",
-         intel: "62efc29c164e274a3ceb5506ef96629e5f4f23704ba6ef67384b783fa49cecad"
+  version "0.5.0"
+  sha256 arm:   "f2533d4097c5463906a7dfd31280f4db284c2d3dedc3b9a3912fcf3d2613e60b",
+         intel: "dc83d9cfe0ea0fe5c74231f04450d964acb0d3f447c105b00015d86ae06ecc62"
 
   url "https://github.com/Utteria/photodew-agent/releases/download/v#{version}/PhotoDew-Agent-macos-#{arch}.dmg"
   name "PhotoDew Agent"
-  desc "Open-source local companion app bridging system and custom fonts to photodew.com"
+  desc "Open-source local companion bridging fonts, ICC profiles, creative assets & direct-save workspaces to photodew.com"
   homepage "https://photodew.com/agent"
 
   livecheck do
