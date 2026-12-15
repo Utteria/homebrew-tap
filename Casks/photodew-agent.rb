@@ -1,9 +1,9 @@
 cask "photodew-agent" do
-  arch arm: "arm64", intel: "8e16374e2d36a701d1ef189d0f97d617bef937f0d13c9b31f88aa9faec60d633"
+  arch arm: "arm64", intel: "amd64"
 
-  version "0.3.0"
-  sha256 arm:   "dbe4a75a0301ea245d40603a5df8d921adb02bea3ebacb51845be0f9760a3071",
-         intel: "8e16374e2d36a701d1ef189d0f97d617bef937f0d13c9b31f88aa9faec60d633"
+  version "0.3.1"
+  sha256 arm:   "42639864c6c8a75a3195fd241fe9d7b8ffa9a9262bf2153e0be0c27c3bb82fcf",
+         intel: "8cfadbaa7afc882944ff082a7defe724ea6e79e4fb27810192942d8450b93eda"
 
   url "https://github.com/Utteria/photodew-agent/releases/download/v#{version}/PhotoDew-Agent-macos-#{arch}.dmg"
   name "PhotoDew Agent"
