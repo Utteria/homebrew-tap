@@ -7,7 +7,7 @@ cask "photodew-agent" do
 
   url "https://downloads.photodew.com/agent/releases/v#{version}/PhotoDew-Agent-macos-#{arch}.dmg"
   name "PhotoDew Agent"
-  desc "Open-source local companion bridging fonts, ICC profiles, creative assets & direct-save workspaces to photodew.com"
+  desc "Local font and workspace helper for PhotoDew"
   homepage "https://photodew.com/agent"
 
   livecheck do
