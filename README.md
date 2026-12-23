@@ -2,7 +2,7 @@
 
 Official Homebrew tap for **PhotoDew Agent** — Local font and workspace helper for PhotoDew.
 
-[PhotoDew](https://photodew.com) — Free local browser photo & PSD layer editor.
+[PhotoDew](https://photodew.com) — Free local browser photo & PSD layer editor. PhotoDew and PhotoDew Agent are permanently 100% free forever — no paid plans and no subscriptions.
 
 ## Install PhotoDew Agent
 
